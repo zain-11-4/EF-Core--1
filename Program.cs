@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-
+            BookDbContext book = new BookDbContext();
+            // i added Migration
         }
     }
 }

@@ -10,7 +10,7 @@ namespace EF_Core__1
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=.;DataBase=BookDB;Trasted_Connection=true;TrustServerCertificate=true");
+            optionsBuilder.UseSqlServer("Server =.; Database = BookDB; Trusted_Connection = True; TrustServerCertificate = True");
 
         }
         public DbSet<Book> Books { get; set; }
